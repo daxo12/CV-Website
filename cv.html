@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jabo Hosanna – CV Profile</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .cv {
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    }
+
+    .header {
+      background: linear-gradient(135deg, #2563eb, #0ea5e9);
+      color: #ffffff;
+      padding: 40px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 48px;
+      font-weight: bold;
+    }
+
+    .header h1 { font-size: 2rem; }
+    .header p { opacity: 0.9; }
+
+    .content {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+    }
+
+    @media(max-width: 768px) {
+      .content { grid-template-columns: 1fr; }
+    }
+
+    .sidebar {
+      background: #f1f5f9;
+      padding: 30px;
+    }
+
+    .main {
+      padding: 30px;
+    }
+
+    h2 {
+      margin-bottom: 15px;
+      font-size: 1.2rem;
+      color: #2563eb;
+    }
+
+    ul { list-style: none; }
+
+    ul li { margin-bottom: 8px; }
+
+    .section { margin-bottom: 30px; }
+
+    .tag {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 6px 12px;
+      border-radius: 20px;
+      margin: 4px 4px 0 0;
+      font-size: 0.85rem;
+    }
+
+    .job { margin-bottom: 20px; }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="cv">
+
+    <!-- HEADER -->
+    <div class="header">
+      <div class="avatar">J</div>
+      <div>
+        <h1>Jabo Hosanna Beni Deniva</h1>
+        <p> Software Developer | Remote Ready</p>
+        <p>📍 Kigali, Rwanda | ✉️ benideniva@gmail.com | 📞 +250 794 673 896</p>
+        <p>
+          🔗 GitHub: <a href="https://github.com/daxo12" style="color:#fff;text-decoration:underline">github.com</a> |
+          🌐 Portfolio: <a href="#" style="color:#fff;text-decoration:underline">https://portfolio-website-jade-beta-10.vercel.app/</a>
+        </p>
+        <br>
+        <a href="#" onclick="window.print()" style="background:#fff;color:#2563eb;padding:10px 20px;border-radius:20px;font-weight:600;text-decoration:none">Download CV (PDF)</a>
+      </div>
+    </div>
+      <div>
+        <h1>Jabo Hosanna Beni Deniva</h1>
+        <p>Software Developer</p>
+        <p>📍 Kigali, Rwanda | ✉️ benideniva@gmail.com | 📞 +250 794 673 896</p>
+      </div>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+      <!-- SIDEBAR -->
+      <div class="sidebar">
+
+        <div class="section">
+          <h2>Profile</h2>
+          <p>Motivated  software developer with strong fundamentals in web and software development. Passionate about building real-world solutions and learning new technologies.</p>
+        </div>
+
+        <div class="section">
+          <h2>Skills</h2>
+          <p><strong>Core Technologies</strong></p>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">PHP</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">React </span>
+          <span class="tag">Git</span>
+          <span class="tag">GitHub</span>
+           <span class="tag">Wordpress</span>
+
+          <p style="margin-top:15px"><strong>Other Languages Exposure</strong></p>
+          <span class="tag">Python</span>
+          <span class="tag">Java</span>
+          <span class="tag">C</span>
+          <span class="tag">C++</span>
+          <span class="tag">C#</span>
+          <span class="tag">TypeScript</span>
+
+        </div>
+
+        <div class="section">
+          <h2>Languages</h2>
+          <ul>
+            <li>English – Fluent</li>
+            
+            <li>French – Fluent</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- MAIN -->
+      <div class="main">
+
+        <div class="section">
+          <h2>Education</h2>
+          <div class="job">
+            <strong>A-Level – Software Development</strong><br>
+            Lycee de Kicukiro APADE (2022 – 2025)
+          </div>
+          <div class="job">
+            <strong>O-Level</strong><br>
+            Ecole Secondaire de Ruhango (2019 – 2022)
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Projects</h2>
+
+          <div class="job">
+            <strong>Student Management System</strong>
+            <p>CRUD-based web application built with PHP and MySQL, including authentication and role management.</p>
+            
+          </div>
+
+          
+
+          <div class="job">
+            <strong>Property Listing Mangement System </strong>
+            <p>Secure authentication system using PHP, MySQL, and password hashing.</p>
+          </div>
+
+          <div class="job">
+            <strong>School Results Management System</strong>
+            <p>Online results management system for teachers and students.</p>
+          </div>
+
+          <div class="job">
+            <strong>Doctor Appointment System</strong>
+            <p>Doctor Appointment Managemnt System.</p>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Declaration</h2>
+          <p>I declare that the information provided above is true and correct.</p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  © 2025 Jabo Hosanna – CV Profile Website
+</footer>
+
+</body>
+</html>
